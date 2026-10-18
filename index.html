@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>篆书 / 甲骨文创作玩具 · Script as Material</title>
+<meta name="description" content="用篆书与甲骨文做卡片、抽象画、表情包的单文件工具集。Script as Material: generative art toys built on Chinese palaeographic glyphs.">
+<style>
+  :root{
+    --ink:#14110f; --ink2:#1d1916; --paper:#e8e0d2; --paper-dim:#a99f8d;
+    --seal:#a8322d; --line:#332c26;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--ink); color:var(--paper);
+    font-family:"Songti SC","Source Han Serif SC","Noto Serif CJK SC",Georgia,"Times New Roman",serif;
+    line-height:1.75; -webkit-font-smoothing:antialiased;
+    background-image:radial-gradient(circle at 20% 0%,rgba(168,50,45,.10),transparent 45%),
+                     radial-gradient(circle at 85% 15%,rgba(232,224,210,.05),transparent 40%);
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:clamp(28px,6vw,72px) clamp(18px,4vw,32px) 96px}
+  header{border-bottom:1px solid var(--line);padding-bottom:clamp(20px,3vw,32px);margin-bottom:clamp(24px,4vw,44px)}
+  .seal{display:inline-block;background:var(--seal);color:#f6efe3;font-size:13px;letter-spacing:.32em;
+    padding:6px 10px 6px 14px;border-radius:2px;margin-bottom:18px}
+  h1{font-size:clamp(28px,5vw,42px);margin:0 0 10px;font-weight:600;letter-spacing:.02em}
+  h1 span{color:var(--paper-dim);font-weight:400;font-size:.52em;letter-spacing:.06em;display:block;margin-top:10px;
+    font-family:Georgia,serif;font-style:italic}
+  .lede{color:var(--paper-dim);max-width:60ch;margin:0}
+  .grid{display:grid;gap:clamp(14px,2.4vw,22px);grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  .card{display:flex;flex-direction:column;background:var(--ink2);border:1px solid var(--line);
+    border-radius:4px;overflow:hidden;text-decoration:none;color:inherit;
+    transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+  .card:hover{transform:translateY(-3px);border-color:#5a4d41;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+  .thumb{aspect-ratio:4/3;background:#0e0c0a;overflow:hidden;border-bottom:1px solid var(--line)}
+  .thumb img{width:100%;height:100%;object-fit:cover;display:block;opacity:.92}
+  .card:hover .thumb img{opacity:1}
+  .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+  h2{margin:0;font-size:18px;font-weight:600;letter-spacing:.04em}
+  .body p{margin:0;color:var(--paper-dim);font-size:14px;line-height:1.7}
+  .go{margin-top:auto;padding-top:12px;font-size:13px;color:var(--seal);letter-spacing:.1em}
+  .card:hover .go{color:#d0554e}
+  footer{margin-top:clamp(32px,5vw,56px);padding-top:22px;border-top:1px solid var(--line);
+    color:var(--paper-dim);font-size:13px;display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between}
+  footer a{color:var(--paper);text-decoration:none;border-bottom:1px solid var(--line)}
+  footer a:hover{border-color:var(--seal)}
+  .note{color:var(--paper-dim);font-size:13px;margin-top:clamp(20px,3vw,30px)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="seal">說文 · 篆</div>
+    <h1>篆书 / 甲骨文创作玩具
+      <span>Script as Material — generative art toys built on Chinese palaeographic glyphs</span>
+    </h1>
+    <p class="lede">把三千年前的字形当作材料：拆笔画、排版面、做图案。每个工具都是单个 HTML 文件，字体已内嵌，打开即用，也能离线保存到本地。</p>
+  </header>
+
+  <main class="grid">
+    <a class="card" href="%E7%AF%86%E4%B9%A6%E5%8D%A1%E7%89%87.html">
+      <div class="thumb"><img src="%E7%AF%86%E4%B9%A6%E5%8D%A1%E7%89%87.html" alt="篆书卡片 预览" loading="lazy"></div>
+      <div class="body">
+        <h2>篆书卡片</h2>
+        <p>把任意文字排成篆书卡片：竖排、落款、印章，导出图片。</p>
+        <span class="go">打开 →</span>
+      </div>
+    </a>
+    <a class="card" href="%E7%AF%86%E4%B9%A6%E6%8A%BD%E8%B1%A1%E7%94%BB.html">
+      <div class="thumb"><img src="%E7%AF%86%E4%B9%A6%E6%8A%BD%E8%B1%A1%E7%94%BB_%E5%85%AD%E7%A7%8D%E5%BF%83%E5%A2%83%E9%A2%84%E8%A7%88.png" alt="篆书抽象画 预览" loading="lazy"></div>
+      <div class="body">
+        <h2>篆书抽象画</h2>
+        <p>把小篆字形拆成点画，生成六种心境风格的抽象画面。</p>
+        <span class="go">打开 →</span>
+      </div>
+    </a>
+    <a class="card" href="%E5%8F%A4%E6%96%87%E5%AD%97%E8%A1%A8%E6%83%85%E5%8C%85.html">
+      <div class="thumb"><img src="%E5%8F%A4%E6%96%87%E5%AD%97%E8%A1%A8%E6%83%85%E5%8C%85_%E9%A2%84%E8%A7%88.png" alt="古文字表情包 预览" loading="lazy"></div>
+      <div class="body">
+        <h2>古文字表情包</h2>
+        <p>用甲骨文和小篆拼表情包，一键存图，发群不撞款。</p>
+        <span class="go">打开 →</span>
+      </div>
+    </a>
+    <a class="card" href="%E5%B0%8F%E7%AF%86%E4%B8%8E%E7%94%B2%E9%AA%A8%E6%96%87%E5%AF%B9%E7%85%A7.png" target="_blank" rel="noopener">
+      <div class="thumb"><img src="%E5%B0%8F%E7%AF%86%E4%B8%8E%E7%94%B2%E9%AA%A8%E6%96%87%E5%AF%B9%E7%85%A7.png" alt="小篆 · 甲骨文对照 预览" loading="lazy"></div>
+      <div class="body">
+        <h2>小篆 · 甲骨文对照</h2>
+        <p>同一批字的小篆与甲骨文并置，用来比对字形源流。</p>
+        <span class="go">查看对照图 →</span>
+      </div>
+    </a>
+  </main>
+
+  <p class="note">除对照图外，每个工具都可单独下载使用：在文件页点 Download，双击即可运行，无需联网、无需安装字体。</p>
+
+  <footer>
+    <span>字形来源：开元小篆（OFL-1.1）、鏡原甲骨文（SIL OFL-1.1）等，详见仓库内的授权文件。</span>
+    <span><a href="https://github.com/Ivan666jjj/zhuanshu-tools">源码仓库</a> · <a href="https://ivan666jjj.github.io/yigezi/">相关项目：一个字的一生</a></span>
+  </footer>
+</div>
+</body>
+</html>
