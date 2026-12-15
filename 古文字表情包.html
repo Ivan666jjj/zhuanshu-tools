@@ -735,8 +735,8 @@ document.getElementById('text').addEventListener('input', render);
 document.getElementById('text').addEventListener('keydown', (e) => { if (e.key === 'Enter') render(); });
 
 // 字体就绪后补画
-document.fonts.load(`340px "ShuowenSeal"`).then(render).catch(() => {});
-document.fonts.load(`340px "JiaGuWenLocal"`).then(render).catch(() => {});
+document.fonts.load(`340px "ShuowenSeal"`, (getText() + '印字的表情小焕').slice(0, 40)).then(render).catch(() => {});
+document.fonts.load(`340px "JiaGuWenLocal"`, (getText() + '印字的表情小焕').slice(0, 40)).then(render).catch(() => {});
 document.fonts.ready.then(() => { buildFontList(); render(); });
 setTimeout(() => { buildFontList(); render(); }, 100);
 
